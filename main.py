@@ -1,4 +1,7 @@
-"""Entry: the Wi-Fi's excuse for dropping, in its own voice."""
+"""Entry: the Wi-Fi's excuse for dropping, in its own voice.
+
+Revision: microwave interference plus blinking-lights voice.
+"""
 import os
 
 TEXT = (
